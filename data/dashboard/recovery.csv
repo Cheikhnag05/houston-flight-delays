@@ -1,0 +1,6 @@
+scheduled_ground_time,turnarounds,avg_inbound_delay_min,left_late_pct
+1: under 45 min,1170,41.7,99.9
+2: 45-59 min,2465,41.4,97.6
+3: 60-74 min,1410,40.9,86.2
+4: 75-89 min,863,41.3,58.1
+5: 90 min and over,843,42.8,27.4

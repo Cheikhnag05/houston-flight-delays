@@ -1,0 +1,12 @@
+airline,airport,flights,on_time_arrival_pct,cancelled_pct,avg_departure_delay_min
+B6,IAH,1153,56.3,3.64,39.6
+NK,IAH,2902,67.4,4.38,23.4
+F9,IAH,5797,70.1,2.23,25.1
+WN,HOU,49420,73.6,0.74,16.2
+AA,IAH,8080,74.8,2.33,29.8
+OO,IAH,15204,75.9,1.0,23.3
+MQ,IAH,1191,76.7,1.93,22.7
+DL,IAH,8405,79.3,1.83,17.2
+UA,IAH,73542,79.9,0.55,13.9
+AS,IAH,1170,80.9,0.51,11.9
+DL,HOU,1375,81.3,2.04,15.6

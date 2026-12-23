@@ -1,0 +1,99 @@
+{
+  "flights": 343659,
+  "departures": 171841,
+  "period": [
+    "2025-11-01",
+    "2026-10-31"
+  ],
+  "delay_minutes_by_cause_pct": {
+    "late_aircraft": 39.4,
+    "carrier": 33.3,
+    "air_traffic_system": 22.0,
+    "extreme_weather": 5.2,
+    "security": 0.2
+  },
+  "recovery": [
+    {
+      "scheduled_ground_time": "1: under 45 min",
+      "turnarounds": 1170,
+      "avg_inbound_delay_min": 41.7,
+      "left_late_pct": 99.9
+    },
+    {
+      "scheduled_ground_time": "2: 45-59 min",
+      "turnarounds": 2465,
+      "avg_inbound_delay_min": 41.4,
+      "left_late_pct": 97.6
+    },
+    {
+      "scheduled_ground_time": "3: 60-74 min",
+      "turnarounds": 1410,
+      "avg_inbound_delay_min": 40.9,
+      "left_late_pct": 86.2
+    },
+    {
+      "scheduled_ground_time": "4: 75-89 min",
+      "turnarounds": 863,
+      "avg_inbound_delay_min": 41.3,
+      "left_late_pct": 58.1
+    },
+    {
+      "scheduled_ground_time": "5: 90 min and over",
+      "turnarounds": 843,
+      "avg_inbound_delay_min": 42.8,
+      "left_late_pct": 27.4
+    }
+  ],
+  "buffer_effect": {
+    "turnarounds": 13447,
+    "points_per_15_min": -18.4,
+    "ci95": [
+      -19.3,
+      -17.6
+    ]
+  },
+  "airlines": [
+    {
+      "airline": "OO",
+      "airport": "IAH",
+      "turnarounds": 1270,
+      "median_ground_time": 61.0,
+      "passed_on_pct": 39.1
+    },
+    {
+      "airline": "UA",
+      "airport": "IAH",
+      "turnarounds": 4209,
+      "median_ground_time": 77.0,
+      "passed_on_pct": 45.4
+    },
+    {
+      "airline": "DL",
+      "airport": "IAH",
+      "turnarounds": 712,
+      "median_ground_time": 56.0,
+      "passed_on_pct": 77.0
+    },
+    {
+      "airline": "WN",
+      "airport": "HOU",
+      "turnarounds": 6486,
+      "median_ground_time": 50.0,
+      "passed_on_pct": 78.3
+    },
+    {
+      "airline": "F9",
+      "airport": "IAH",
+      "turnarounds": 662,
+      "median_ground_time": 55.0,
+      "passed_on_pct": 83.8
+    },
+    {
+      "airline": "AA",
+      "airport": "IAH",
+      "turnarounds": 715,
+      "median_ground_time": 50.0,
+      "passed_on_pct": 85.9
+    }
+  ]
+}
